@@ -18,7 +18,7 @@
 
 - Create the environment and pin dependencies.
 - Obtain the data from the sources in [info.md](info.md), read the licence terms and record versions.
-- Note the known issues before modelling: Non-medical BEIR tasks such as FiQA, Quora, ArguAna and Webis-Touche.
+- Note the known issues before modelling: Non-medical BEIR tasks such as Quora, ArguAna and Webis-Touche.
 - Fix the evaluation split and random seeds before training anything.
 
 ### Phase 1: Common interface

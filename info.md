@@ -19,10 +19,10 @@ Retrieval choices are often made on one benchmark; a repeatable harness shows wh
 
 ## Data
 
-Non-medical BEIR tasks such as FiQA, Quora, ArguAna and Webis-Touche.
+Non-medical BEIR tasks such as Quora, ArguAna and Webis-Touche.
 
 - <https://github.com/beir-cellar/beir>
-- <https://huggingface.co/datasets/BeIR/fiqa>
+- <https://huggingface.co/datasets/BeIR/quora>
 
 ## Approach
 

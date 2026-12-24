@@ -27,10 +27,10 @@ The end product: a one-command benchmark and results page.
 
 ## Data
 
-Non-medical BEIR tasks such as FiQA, Quora, ArguAna and Webis-Touche.
+Non-medical BEIR tasks such as Quora, ArguAna and Webis-Touche.
 
 - <https://github.com/beir-cellar/beir>
-- <https://huggingface.co/datasets/BeIR/fiqa>
+- <https://huggingface.co/datasets/BeIR/quora>
 
 Data is not stored in this repository. Download it into `data/` (git-ignored) and follow each source's licence and terms.
 
